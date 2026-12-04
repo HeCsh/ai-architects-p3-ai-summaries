@@ -1,13 +1,34 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-03T02:36:50.625Z",
+  "updatedAt": "2026-12-04T04:31:04.926Z",
   "articles": [
+    {
+      "title": "KABOOM! How to study the science of explosions",
+      "link": "https://www.snexplores.org/article/explosion-science",
+      "published": "2026-12-03T11:30:00.000Z",
+      "snippet": "Better understanding explosions' powerful bursts of energy could help protect people — and answer deep questions about the universe.",
+      "summary": "Studying powerful explosions helps scientists protect people and answer big questions about the universe. Understanding these bursts of energy better can lead to important discoveries in science."
+    },
+    {
+      "title": "Short-term help from AI can come with longer-term costs",
+      "link": "https://www.snexplores.org/article/ai-help-long-term-costs",
+      "published": "2026-12-02T11:30:00.000Z",
+      "snippet": "Using AI for easy shortcuts makes it harder to later complete tasks without help — and more likely we’ll just give up.",
+      "summary": "Using AI for easy shortcuts makes it harder to later complete tasks without help. This makes people more likely to just give up."
+    },
     {
       "title": "Short-term help from AI can come with longer-term costs",
       "link": "https://www.snexplores.org/article/ai-help-long-term-costs",
       "published": "2026-12-02T11:30:00.000Z",
       "snippet": "Using AI for easy shortcuts makes it harder to later complete tasks without help — and more likely we’ll just give up.",
       "summary": "Using AI for quick shortcuts makes it harder to finish tasks later without help. It also makes people more likely to just give up."
+    },
+    {
+      "title": "Dazzling award-winning photos reveal tiny hidden worlds",
+      "link": "https://www.snexplores.org/article/dazzling-science-photos-nikon-2026",
+      "published": "2026-12-01T11:30:00.000Z",
+      "snippet": "Winners of this year’s Nikon Small World contest captured flying ink droplets, a molting tardigrade, an adorable jumping spider and more.",
+      "summary": "Award-winning photos from the Nikon Small World contest show tiny hidden worlds, including flying ink droplets and a molting tardigrade. These winning images captured incredible details like an adorable jumping spider and more."
     },
     {
       "title": "Dazzling award-winning photos reveal tiny hidden worlds",
@@ -22,6 +43,20 @@
       "published": "2026-12-01T11:30:00.000Z",
       "snippet": "Winners of this year’s Nikon Small World contest captured flying ink droplets, a molting tardigrade, an adorable jumping spider and more.",
       "summary": "Winners of the Nikon Small World contest took amazing pictures of tiny hidden worlds. Their winning photos show things like flying ink droplets, a molting tardigrade, and a jumping spider."
+    },
+    {
+      "title": "Our solar system may have gotten a big jump-start from magnetism",
+      "link": "https://www.snexplores.org/article/magnetic-field-start-solar-system",
+      "published": "2026-11-30T11:30:00.000Z",
+      "snippet": "Roughly 4.5-billion-year-old meteorites reveal that a powerful magnetic field may have helped fuel our sun’s early growth and kick off the solar system.",
+      "summary": "Ancient meteorites show that a powerful magnetic field may have helped fuel the sun's early growth. This magnetic field also likely helped kick off the creation of our solar system 4.5 billion years ago."
+    },
+    {
+      "title": "Scientists Say: Allotrope",
+      "link": "https://www.snexplores.org/article/scientists-say-allotrope-definition-pronunciation",
+      "published": "2026-11-30T11:30:00.000Z",
+      "snippet": "Diamonds are hard and glittery. Graphite is flaky and dark. Yet, both consist of pure carbon. The difference lies in how atoms are arranged.",
+      "summary": "Diamonds and graphite are both made of pure carbon, but diamonds are hard and glittery while graphite is flaky and dark. This difference happens because their atoms are arranged in different ways."
     },
     {
       "title": "Our solar system may have gotten a big jump-start from magnetism",
@@ -50,41 +85,6 @@
       "published": "2026-11-30T11:30:00.000Z",
       "snippet": "Diamonds are hard and glittery. Graphite is flaky and dark. Yet, both consist of pure carbon. The difference lies in how atoms are arranged.",
       "summary": "Diamonds and graphite are both made of pure carbon, but diamonds are hard and glittery while graphite is flaky and dark. This difference happens because their carbon atoms are arranged in different ways."
-    },
-    {
-      "title": "Our solar system may have gotten a big jump-start from magnetism",
-      "link": "https://www.snexplores.org/article/magnetic-field-start-solar-system",
-      "published": "2026-11-30T11:30:00.000Z",
-      "snippet": "Roughly 4.5-billion-year-old meteorites reveal that a powerful magnetic field may have helped fuel our sun’s early growth and kick off the solar system.",
-      "summary": "Ancient meteorites show that a powerful magnetic field may have helped the sun grow during its early days. This magnetic field also likely helped kick off the creation of our solar system 4.5 billion years ago."
-    },
-    {
-      "title": "Scientists Say: Allotrope",
-      "link": "https://www.snexplores.org/article/scientists-say-allotrope-definition-pronunciation",
-      "published": "2026-11-30T11:30:00.000Z",
-      "snippet": "Diamonds are hard and glittery. Graphite is flaky and dark. Yet, both consist of pure carbon. The difference lies in how atoms are arranged.",
-      "summary": "Diamonds and graphite are both made of pure carbon, but they look and feel very different. The reason they are different is because their atoms are arranged in different ways."
-    },
-    {
-      "title": "Our solar system may have gotten a big jump-start from magnetism",
-      "link": "https://www.snexplores.org/article/magnetic-field-start-solar-system",
-      "published": "2026-11-30T11:30:00.000Z",
-      "snippet": "Roughly 4.5-billion-year-old meteorites reveal that a powerful magnetic field may have helped fuel our sun’s early growth and kick off the solar system.",
-      "summary": "Ancient meteorites show that a powerful magnetic field may have helped fuel the sun's early growth. This magnetic field also likely helped kick off the creation of our solar system 4.5 billion years ago."
-    },
-    {
-      "title": "Scientists Say: Allotrope",
-      "link": "https://www.snexplores.org/article/scientists-say-allotrope-definition-pronunciation",
-      "published": "2026-11-30T11:30:00.000Z",
-      "snippet": "Diamonds are hard and glittery. Graphite is flaky and dark. Yet, both consist of pure carbon. The difference lies in how atoms are arranged.",
-      "summary": "Diamonds and graphite are both made of pure carbon, but diamonds are hard and glittery while graphite is flaky and dark. This difference happens because their carbon atoms are arranged in different ways."
-    },
-    {
-      "title": "Insects once had 24 legs",
-      "link": "https://www.snexplores.org/article/insects-had-24-legs",
-      "published": "2026-11-25T11:30:00.000Z",
-      "snippet": "A many-legged creature from long ago helps fill a major gap in the fossil record — and hints at how today’s insects ended up with just six legs.",
-      "summary": "A newly discovered many-legged creature from long ago helps fill an important gap in the fossil record. This ancient animal also gives scientists clues about how modern insects ended up with only six legs."
     }
   ]
 }
