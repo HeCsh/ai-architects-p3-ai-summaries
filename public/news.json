@@ -1,7 +1,14 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-04T22:35:41.405Z",
+  "updatedAt": "2026-12-05T07:59:44.885Z",
   "articles": [
+    {
+      "title": "Scorpion hairs inspired a device that detects breathing problems",
+      "link": "https://www.snexplores.org/article/scorpion-hair-detect-breathing-problems",
+      "published": "2026-12-04T11:30:00.000Z",
+      "snippet": "By copying the ultrasensitive hairs that help scorpions hunt in darkness, this sensor can pick up signs of lung disease from a single breath.",
+      "summary": "Scientists made a new sensor by copying the ultrasensitive hairs that help scorpions hunt in the dark. This device can detect signs of lung disease from just one breath."
+    },
     {
       "title": "Scorpion hairs inspired a device that detects breathing problems",
       "link": "https://www.snexplores.org/article/scorpion-hair-detect-breathing-problems",
@@ -15,6 +22,13 @@
       "published": "2026-12-04T11:30:00.000Z",
       "snippet": "By copying the ultrasensitive hairs that help scorpions hunt in darkness, this sensor can pick up signs of lung disease from a single breath.",
       "summary": "Scientists created a new breathing sensor by copying the ultrasensitive hairs that scorpions use to hunt in the dark. This device can detect signs of lung disease from just a single breath."
+    },
+    {
+      "title": "KABOOM! How to study the science of explosions",
+      "link": "https://www.snexplores.org/article/explosion-science",
+      "published": "2026-12-03T11:30:00.000Z",
+      "snippet": "Better understanding explosions' powerful bursts of energy could help protect people — and answer deep questions about the universe.",
+      "summary": "Studying explosions helps scientists figure out how to keep people safe and answer big questions about the universe. Understanding these powerful bursts of energy is important for both safety and space science."
     },
     {
       "title": "KABOOM! How to study the science of explosions",
@@ -36,6 +50,13 @@
       "published": "2026-12-03T11:30:00.000Z",
       "snippet": "Better understanding explosions' powerful bursts of energy could help protect people — and answer deep questions about the universe.",
       "summary": "Studying powerful explosions helps scientists protect people and answer big questions about the universe. Understanding these bursts of energy better can lead to important discoveries in science."
+    },
+    {
+      "title": "Short-term help from AI can come with longer-term costs",
+      "link": "https://www.snexplores.org/article/ai-help-long-term-costs",
+      "published": "2026-12-02T11:30:00.000Z",
+      "snippet": "Using AI for easy shortcuts makes it harder to later complete tasks without help — and more likely we’ll just give up.",
+      "summary": "Relying on artificial intelligence for easy shortcuts makes it harder to complete tasks later without help. It also makes people more likely to just give up."
     },
     {
       "title": "Short-term help from AI can come with longer-term costs",
@@ -64,27 +85,6 @@
       "published": "2026-12-02T11:30:00.000Z",
       "snippet": "Using AI for easy shortcuts makes it harder to later complete tasks without help — and more likely we’ll just give up.",
       "summary": "Using AI for quick shortcuts makes it harder to finish tasks later without help. It also makes people more likely to just give up."
-    },
-    {
-      "title": "Dazzling award-winning photos reveal tiny hidden worlds",
-      "link": "https://www.snexplores.org/article/dazzling-science-photos-nikon-2026",
-      "published": "2026-12-01T11:30:00.000Z",
-      "snippet": "Winners of this year’s Nikon Small World contest captured flying ink droplets, a molting tardigrade, an adorable jumping spider and more.",
-      "summary": "Winners of the Nikon Small World contest took amazing photos of tiny hidden worlds. Their winning pictures include flying ink droplets, a molting tardigrade, and an adorable jumping spider."
-    },
-    {
-      "title": "Dazzling award-winning photos reveal tiny hidden worlds",
-      "link": "https://www.snexplores.org/article/dazzling-science-photos-nikon-2026",
-      "published": "2026-12-01T11:30:00.000Z",
-      "snippet": "Winners of this year’s Nikon Small World contest captured flying ink droplets, a molting tardigrade, an adorable jumping spider and more.",
-      "summary": "Winners of the Nikon Small World contest captured amazing photos of tiny creatures and objects, including flying ink droplets, a molting tardigrade, and a jumping spider. These dazzling, award-winning pictures reveal hidden worlds that are normally too small to see."
-    },
-    {
-      "title": "Dazzling award-winning photos reveal tiny hidden worlds",
-      "link": "https://www.snexplores.org/article/dazzling-science-photos-nikon-2026",
-      "published": "2026-12-01T11:30:00.000Z",
-      "snippet": "Winners of this year’s Nikon Small World contest captured flying ink droplets, a molting tardigrade, an adorable jumping spider and more.",
-      "summary": "Award-winning photos from the Nikon Small World contest show tiny hidden worlds, including flying ink droplets and a molting tardigrade. These winning images captured incredible details like an adorable jumping spider and more."
     }
   ]
 }
