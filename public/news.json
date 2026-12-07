@@ -1,7 +1,14 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-06T17:58:34.338Z",
+  "updatedAt": "2026-12-07T00:21:55.127Z",
   "articles": [
+    {
+      "title": "Scorpion hairs inspired a device that detects breathing problems",
+      "link": "https://www.snexplores.org/article/scorpion-hair-detect-breathing-problems",
+      "published": "2026-12-04T11:30:00.000Z",
+      "snippet": "By copying the ultrasensitive hairs that help scorpions hunt in darkness, this sensor can pick up signs of lung disease from a single breath.",
+      "summary": "Scientists made a new sensor by copying the ultrasensitive hairs that help scorpions hunt in the dark. This device can detect signs of lung disease from just one breath."
+    },
     {
       "title": "Scorpion hairs inspired a device that detects breathing problems",
       "link": "https://www.snexplores.org/article/scorpion-hair-detect-breathing-problems",
@@ -56,6 +63,13 @@
       "link": "https://www.snexplores.org/article/explosion-science",
       "published": "2026-12-03T11:30:00.000Z",
       "snippet": "Better understanding explosions' powerful bursts of energy could help protect people — and answer deep questions about the universe.",
+      "summary": "Studying powerful explosions helps scientists protect people and answer big questions about the universe. Understanding these bursts of energy better can lead to improved safety and deeper knowledge."
+    },
+    {
+      "title": "KABOOM! How to study the science of explosions",
+      "link": "https://www.snexplores.org/article/explosion-science",
+      "published": "2026-12-03T11:30:00.000Z",
+      "snippet": "Better understanding explosions' powerful bursts of energy could help protect people — and answer deep questions about the universe.",
       "summary": "Studying powerful explosions helps scientists protect people and answer big questions about the universe. Understanding these bursts of energy is useful for learning more about how the universe works."
     },
     {
@@ -71,20 +85,6 @@
       "published": "2026-12-03T11:30:00.000Z",
       "snippet": "Better understanding explosions' powerful bursts of energy could help protect people — and answer deep questions about the universe.",
       "summary": "Studying the powerful bursts of energy from explosions can help protect people. It can also answer deep questions about the universe."
-    },
-    {
-      "title": "KABOOM! How to study the science of explosions",
-      "link": "https://www.snexplores.org/article/explosion-science",
-      "published": "2026-12-03T11:30:00.000Z",
-      "snippet": "Better understanding explosions' powerful bursts of energy could help protect people — and answer deep questions about the universe.",
-      "summary": "Studying the powerful energy of explosions can help protect people and answer important questions about the universe. Understanding how these blasts work is an important part of science."
-    },
-    {
-      "title": "KABOOM! How to study the science of explosions",
-      "link": "https://www.snexplores.org/article/explosion-science",
-      "published": "2026-12-03T11:30:00.000Z",
-      "snippet": "Better understanding explosions' powerful bursts of energy could help protect people — and answer deep questions about the universe.",
-      "summary": "Studying explosions helps scientists figure out how to keep people safe and answer big questions about the universe. Understanding these powerful bursts of energy is important for both safety and space science."
     }
   ]
 }
