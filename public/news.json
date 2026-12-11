@@ -1,7 +1,21 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-10T14:34:31.738Z",
+  "updatedAt": "2026-12-11T07:39:44.739Z",
   "articles": [
+    {
+      "title": "How one writer explored what brain rot does to us",
+      "link": "https://www.snexplores.org/article/writer-explored-what-brain-rot-does",
+      "published": "2026-12-10T11:30:00.000Z",
+      "snippet": "Kathryn Hulick’s award-winning writing on tech and AI aims to help people build a healthy relationship with their devices.",
+      "summary": "Kathryn Hulick writes about technology and artificial intelligence to help people have a healthy relationship with their devices. Her award-winning work explores what brain rot does to us."
+    },
+    {
+      "title": "Is the Southwest’s megadrought here to stay?",
+      "link": "https://www.snexplores.org/article/us-southwest-megadrought-climate",
+      "published": "2026-12-10T11:30:00.000Z",
+      "snippet": "After experiencing a historic drought lasting more than a quarter century, this vast region might face a long stretch of even drier years ahead.",
+      "summary": "The Southwest region has experienced a historic drought lasting more than a quarter of a century. It might now face an even longer stretch of drier years ahead."
+    },
     {
       "title": "How one writer explored what brain rot does to us",
       "link": "https://www.snexplores.org/article/writer-explored-what-brain-rot-does",
@@ -21,6 +35,13 @@
       "link": "https://www.snexplores.org/article/video-tiny-snakes-cartwheel",
       "published": "2026-12-09T11:30:00.000Z",
       "snippet": "New videos offer a closer look at a rare escape behavior in some small Southeast Asian snakes.",
+      "summary": "New videos show rare footage of small Southeast Asian snakes escaping danger by cartwheeling. These tiny snakes use this unusual movement as a special defense behavior."
+    },
+    {
+      "title": "Watch these tiny snakes cartwheel to escape danger",
+      "link": "https://www.snexplores.org/article/video-tiny-snakes-cartwheel",
+      "published": "2026-12-09T11:30:00.000Z",
+      "snippet": "New videos offer a closer look at a rare escape behavior in some small Southeast Asian snakes.",
       "summary": "New videos show rare footage of small Southeast Asian snakes escaping danger by doing cartwheels. Researchers are now getting a closer look at this unusual behavior."
     },
     {
@@ -29,6 +50,20 @@
       "published": "2026-12-09T11:30:00.000Z",
       "snippet": "New videos offer a closer look at a rare escape behavior in some small Southeast Asian snakes.",
       "summary": "New videos show small Southeast Asian snakes using a rare cartwheel move to escape danger. This unusual escape behavior gives researchers a closer look at how these tiny reptiles protect themselves."
+    },
+    {
+      "title": "Meet the ‘fire amoeba,’ which thrives in record-breaking heat",
+      "link": "https://www.snexplores.org/article/fire-amoeba-heat-record",
+      "published": "2026-12-08T11:30:00.000Z",
+      "snippet": "Able to reproduce at 145 °F, the amoeba breaks the heat-tolerance record for eukaryotes — a domain of life that also includes plants, animals and fungi.",
+      "summary": "A newly discovered amoeba can reproduce in record-breaking heat of 145 degrees Fahrenheit. This creature breaks the heat-tolerance record for eukaryotes, a group of life that includes plants, animals, and fungi."
+    },
+    {
+      "title": "Let’s learn about fireworks chemistry",
+      "link": "https://www.snexplores.org/article/lets-learn-about-fireworks-chemistry",
+      "published": "2026-12-08T11:30:00.000Z",
+      "snippet": "Why are some fireworks big booms of red sparks, while others are whistling ribbons of blue? Chemistry.",
+      "summary": "Chemistry explains why different fireworks make different sounds and colors, like red sparks or blue whistling ribbons. The different effects in fireworks are caused by chemistry."
     },
     {
       "title": "Meet the ‘fire amoeba,’ which thrives in record-breaking heat",
@@ -50,41 +85,6 @@
       "published": "2026-12-08T11:30:00.000Z",
       "snippet": "Able to reproduce at 145 °F, the amoeba breaks the heat-tolerance record for eukaryotes — a domain of life that also includes plants, animals and fungi.",
       "summary": "A newly discovered amoeba can reproduce in record-breaking heat of 145 degrees Fahrenheit. This ability breaks the previous heat-tolerance record for eukaryotes, a group of life that includes plants, animals, and fungi."
-    },
-    {
-      "title": "Let’s learn about fireworks chemistry",
-      "link": "https://www.snexplores.org/article/lets-learn-about-fireworks-chemistry",
-      "published": "2026-12-08T11:30:00.000Z",
-      "snippet": "Why are some fireworks big booms of red sparks, while others are whistling ribbons of blue? Chemistry.",
-      "summary": "Fireworks make different sounds and colors because of chemistry. This science explains why some fireworks are big red sparks and others are blue whistling ribbons."
-    },
-    {
-      "title": "Meet the ‘fire amoeba,’ which thrives in record-breaking heat",
-      "link": "https://www.snexplores.org/article/fire-amoeba-heat-record",
-      "published": "2026-12-08T11:30:00.000Z",
-      "snippet": "Able to reproduce at 145 °F, the amoeba breaks the heat-tolerance record for eukaryotes — a domain of life that also includes plants, animals and fungi.",
-      "summary": "A newly discovered amoeba can reproduce in record-breaking heat of 145 degrees Fahrenheit. This creature breaks the heat-tolerance record for a group of life that includes plants, animals, and fungi."
-    },
-    {
-      "title": "Let’s learn about fireworks chemistry",
-      "link": "https://www.snexplores.org/article/lets-learn-about-fireworks-chemistry",
-      "published": "2026-12-08T11:30:00.000Z",
-      "snippet": "Why are some fireworks big booms of red sparks, while others are whistling ribbons of blue? Chemistry.",
-      "summary": "Chemistry is responsible for the different colors and sounds of fireworks. This science explains why some fireworks make big red sparks while others create whistling blue ribbons."
-    },
-    {
-      "title": "Meet the ‘fire amoeba,’ which thrives in record-breaking heat",
-      "link": "https://www.snexplores.org/article/fire-amoeba-heat-record",
-      "published": "2026-12-08T11:30:00.000Z",
-      "snippet": "Able to reproduce at 145 °F, the amoeba breaks the heat-tolerance record for eukaryotes — a domain of life that also includes plants, animals and fungi.",
-      "summary": "A newly discovered amoeba can reproduce in record-breaking heat of 145 degrees Fahrenheit. This creature breaks the heat-tolerance record for eukaryotes, a group of life that includes plants, animals, and fungi."
-    },
-    {
-      "title": "Let’s learn about fireworks chemistry",
-      "link": "https://www.snexplores.org/article/lets-learn-about-fireworks-chemistry",
-      "published": "2026-12-08T11:30:00.000Z",
-      "snippet": "Why are some fireworks big booms of red sparks, while others are whistling ribbons of blue? Chemistry.",
-      "summary": "Chemistry explains why different fireworks create various sounds and colors like red sparks or blue whistling ribbons."
     }
   ]
 }
