@@ -1,7 +1,14 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-13T09:09:35.436Z",
+  "updatedAt": "2026-12-14T01:05:30.081Z",
   "articles": [
+    {
+      "title": "A choir of ancient insects filled Jurassic rainforests with song",
+      "link": "https://www.snexplores.org/article/ancient-jurassic-sound-insect-songs",
+      "published": "2026-12-11T11:30:00.000Z",
+      "snippet": "Sound-making structures on preserved wings reveal the ancient insects’ mating calls. This allowed scientists to re-create part of a Jurassic soundscape.",
+      "summary": null
+    },
     {
       "title": "A choir of ancient insects filled Jurassic rainforests with song",
       "link": "https://www.snexplores.org/article/ancient-jurassic-sound-insect-songs",
@@ -22,6 +29,20 @@
       "published": "2026-12-11T11:30:00.000Z",
       "snippet": "Sound-making structures on preserved wings reveal the ancient insects’ mating calls. This allowed scientists to re-create part of a Jurassic soundscape.",
       "summary": "Fossilized insect wings have allowed scientists to discover what kind of mating calls ancient insects made during the Jurassic period. This discovery helped researchers recreate the sounds of an ancient rainforest."
+    },
+    {
+      "title": "How one writer explored what brain rot does to us",
+      "link": "https://www.snexplores.org/article/writer-explored-what-brain-rot-does",
+      "published": "2026-12-10T11:30:00.000Z",
+      "snippet": "Kathryn Hulick’s award-winning writing on tech and AI aims to help people build a healthy relationship with their devices.",
+      "summary": "Author Kathryn Hulick writes about technology and artificial intelligence to help people use their devices in a healthy way. Her award-winning work focuses on how these digital tools affect our brains."
+    },
+    {
+      "title": "Is the Southwest’s megadrought here to stay?",
+      "link": "https://www.snexplores.org/article/us-southwest-megadrought-climate",
+      "published": "2026-12-10T11:30:00.000Z",
+      "snippet": "After experiencing a historic drought lasting more than a quarter century, this vast region might face a long stretch of even drier years ahead.",
+      "summary": "The Southwest region has recently suffered through a historic drought lasting more than twenty -five years. Looking ahead, this area might face an even longer stretch of dry years."
     },
     {
       "title": "How one writer explored what brain rot does to us",
@@ -64,27 +85,6 @@
       "published": "2026-12-10T11:30:00.000Z",
       "snippet": "After experiencing a historic drought lasting more than a quarter century, this vast region might face a long stretch of even drier years ahead.",
       "summary": "The Southwest region has experienced a historic drought lasting more than a quarter century. It might now face an even longer stretch of drier years ahead."
-    },
-    {
-      "title": "How one writer explored what brain rot does to us",
-      "link": "https://www.snexplores.org/article/writer-explored-what-brain-rot-does",
-      "published": "2026-12-10T11:30:00.000Z",
-      "snippet": "Kathryn Hulick’s award-winning writing on tech and AI aims to help people build a healthy relationship with their devices.",
-      "summary": "Kathryn Hulick writes about technology and artificial intelligence to help people have a healthy relationship with their devices. Her award-winning work explores what brain rot does to us."
-    },
-    {
-      "title": "Is the Southwest’s megadrought here to stay?",
-      "link": "https://www.snexplores.org/article/us-southwest-megadrought-climate",
-      "published": "2026-12-10T11:30:00.000Z",
-      "snippet": "After experiencing a historic drought lasting more than a quarter century, this vast region might face a long stretch of even drier years ahead.",
-      "summary": "The Southwest region has experienced a historic drought lasting more than a quarter of a century. It might now face an even longer stretch of drier years ahead."
-    },
-    {
-      "title": "How one writer explored what brain rot does to us",
-      "link": "https://www.snexplores.org/article/writer-explored-what-brain-rot-does",
-      "published": "2026-12-10T11:30:00.000Z",
-      "snippet": "Kathryn Hulick’s award-winning writing on tech and AI aims to help people build a healthy relationship with their devices.",
-      "summary": "Author Kathryn Hulick writes about technology and artificial intelligence to help people build a healthy relationship with their devices. Her award-winning work explores what brain rot does to us."
     }
   ]
 }
