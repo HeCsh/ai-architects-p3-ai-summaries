@@ -1,13 +1,34 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-16T19:30:38.392Z",
+  "updatedAt": "2026-12-17T01:49:22.317Z",
   "articles": [
     {
       "title": "This comedy professor teaches students to be funnier",
       "link": "https://www.snexplores.org/article/comedy-professor-teach-funny-humor",
       "published": "2026-12-16T11:30:00.000Z",
       "snippet": "Anne Libera helps students learn to build focus, listening and response skills as a group through improv and comedy.",
+      "summary": "Anne Libera is a comedy professor who uses improv to teach students important group skills like focus, listening, and responding. Through comedy, she helps learners work together and build these abilities."
+    },
+    {
+      "title": "This comedy professor teaches students to be funnier",
+      "link": "https://www.snexplores.org/article/comedy-professor-teach-funny-humor",
+      "published": "2026-12-16T11:30:00.000Z",
+      "snippet": "Anne Libera helps students learn to build focus, listening and response skills as a group through improv and comedy.",
       "summary": "Anne Libera is a comedy professor who teaches students how to build focus, listening, and response skills. She helps them learn these group skills through improv and comedy."
+    },
+    {
+      "title": "A newfound compound may fight a deadly brain-eating amoeba",
+      "link": "https://www.snexplores.org/article/compound-fight-brain-eating-amoeba",
+      "published": "2026-12-15T11:30:00.000Z",
+      "snippet": "A molecule from deep-sea bacteria slowed the amoeba’s growth in lab tests, raising hope for a new treatment.",
+      "summary": "A new molecule found in deep-sea bacteria slowed the growth of a deadly brain-eating amoeba in lab tests. This discovery raises hope for a new treatment against the amoeba."
+    },
+    {
+      "title": "This teen measured potentially harmful chemicals in menstrual pads",
+      "link": "https://www.snexplores.org/article/phthalates-chemicals-menstrual-pads",
+      "published": "2026-12-15T11:30:00.000Z",
+      "snippet": "Drugstore brand pads contain more hormone-disrupting phthalates than organic pads, her experiment showed.",
+      "summary": "A teenager's experiment showed that regular drugstore menstrual pads contain more hormone-disrupting chemicals called phthalates than organic pads. These chemicals are potentially harmful."
     },
     {
       "title": "A newfound compound may fight a deadly brain-eating amoeba",
@@ -63,28 +84,7 @@
       "link": "https://www.snexplores.org/article/true-blue-rose-flower-genes",
       "published": "2026-12-14T11:30:00.000Z",
       "snippet": "Scientists engineered roses to make blue pigments. But it took colorless helper molecules to finally get blue blooms.",
-      "summary": "Scientists engineered roses to make blue pigments, but they needed colorless helper molecules to finally create true blue blooms."
-    },
-    {
-      "title": "Scientists Say: Habitat",
-      "link": "https://www.snexplores.org/article/scientists-say-habitat-definition-pronunciation",
-      "published": "2026-12-14T11:30:00.000Z",
-      "snippet": "Think of an aquarium tank or a pet tarantula's terrarium as a humanmade habitat.",
-      "summary": "A habitat is like an aquarium tank or a pet tarantula terrarium that is made by humans. Scientists use these examples to explain what a humanmade habitat is."
-    },
-    {
-      "title": "A true blue rose finally exists",
-      "link": "https://www.snexplores.org/article/true-blue-rose-flower-genes",
-      "published": "2026-12-14T11:30:00.000Z",
-      "snippet": "Scientists engineered roses to make blue pigments. But it took colorless helper molecules to finally get blue blooms.",
-      "summary": "Scientists engineered roses to make blue pigments, but they needed colorless helper molecules to finally create true blue blooms."
-    },
-    {
-      "title": "Scientists Say: Habitat",
-      "link": "https://www.snexplores.org/article/scientists-say-habitat-definition-pronunciation",
-      "published": "2026-12-14T11:30:00.000Z",
-      "snippet": "Think of an aquarium tank or a pet tarantula's terrarium as a humanmade habitat.",
-      "summary": "An aquarium tank or a pet tarantula's terrarium can be thought of as a humanmade habitat. Scientists describe these spaces as habitats."
+      "summary": "Scientists genetically engineered roses to create blue pigments and used colorless helper molecules to finally produce true blue blooms."
     }
   ]
 }
