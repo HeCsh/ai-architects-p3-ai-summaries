@@ -1,7 +1,14 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-17T22:14:19.605Z",
+  "updatedAt": "2026-12-18T05:35:29.558Z",
   "articles": [
+    {
+      "title": "A planet beyond our solar system may glow like Earth’s northern lights",
+      "link": "https://www.snexplores.org/article/radio-waves-exoplanet-aurora-glow",
+      "published": "2026-12-17T14:58:43.000Z",
+      "snippet": "Radio waves from the distant gas giant may hint at its auroral glow — and the superstrong magnetic field behind it.",
+      "summary": "Radio waves from a distant gas giant might hint at its auroral glow and its superstrong magnetic field. This discovery suggests that a planet beyond our solar system may glow like Earth's northern lights."
+    },
     {
       "title": "A planet beyond our solar system may glow like Earth’s northern lights",
       "link": "https://www.snexplores.org/article/radio-waves-exoplanet-aurora-glow",
@@ -21,6 +28,13 @@
       "link": "https://www.snexplores.org/article/materials-block-wi-fi-signal",
       "published": "2026-12-17T11:30:00.000Z",
       "snippet": "Spotty Wi-Fi can be a big pain. Try testing different materials to see if they block internet connectivity.",
+      "summary": "Spotty Wi-Fi can be a big pain, so you can try testing different materials to see if they block internet connectivity."
+    },
+    {
+      "title": "Experiment: Which materials block a Wi-Fi signal?",
+      "link": "https://www.snexplores.org/article/materials-block-wi-fi-signal",
+      "published": "2026-12-17T11:30:00.000Z",
+      "snippet": "Spotty Wi-Fi can be a big pain. Try testing different materials to see if they block internet connectivity.",
       "summary": "To fix annoying spotty Wi-Fi, you can do an experiment to test which materials block internet connectivity."
     },
     {
@@ -29,6 +43,13 @@
       "published": "2026-12-17T11:30:00.000Z",
       "snippet": "Spotty Wi-Fi can be a big pain. Try testing different materials to see if they block internet connectivity.",
       "summary": "You can test different materials to see which ones block Wi-Fi signals and cause spotty internet. Try doing this experiment to find out how materials affect your connectivity."
+    },
+    {
+      "title": "This comedy professor teaches students to be funnier",
+      "link": "https://www.snexplores.org/article/comedy-professor-teach-funny-humor",
+      "published": "2026-12-16T11:30:00.000Z",
+      "snippet": "Anne Libera helps students learn to build focus, listening and response skills as a group through improv and comedy.",
+      "summary": "Anne Libera is a comedy professor who teaches students how to be funnier. She uses improv and comedy to help students build focus, listening, and response skills as a group."
     },
     {
       "title": "This comedy professor teaches students to be funnier",
@@ -64,27 +85,6 @@
       "published": "2026-12-16T11:30:00.000Z",
       "snippet": "Anne Libera helps students learn to build focus, listening and response skills as a group through improv and comedy.",
       "summary": "Anne Libera is a comedy professor who teaches students how to build focus, listening, and response skills. She helps them learn these group skills through improv and comedy."
-    },
-    {
-      "title": "A newfound compound may fight a deadly brain-eating amoeba",
-      "link": "https://www.snexplores.org/article/compound-fight-brain-eating-amoeba",
-      "published": "2026-12-15T11:30:00.000Z",
-      "snippet": "A molecule from deep-sea bacteria slowed the amoeba’s growth in lab tests, raising hope for a new treatment.",
-      "summary": "Scientists tested a new molecule from deep-sea bacteria that slowed the growth of a deadly brain-eating amoeba in the lab. This discovery gives hope that researchers can develop a new treatment for the dangerous infection."
-    },
-    {
-      "title": "This teen measured potentially harmful chemicals in menstrual pads",
-      "link": "https://www.snexplores.org/article/phthalates-chemicals-menstrual-pads",
-      "published": "2026-12-15T11:30:00.000Z",
-      "snippet": "Drugstore brand pads contain more hormone-disrupting phthalates than organic pads, her experiment showed.",
-      "summary": "A teen's experiment showed that regular drugstore menstrual pads contain more hormone-disrupting phthalates than organic pads. These chemicals are potentially harmful."
-    },
-    {
-      "title": "A newfound compound may fight a deadly brain-eating amoeba",
-      "link": "https://www.snexplores.org/article/compound-fight-brain-eating-amoeba",
-      "published": "2026-12-15T11:30:00.000Z",
-      "snippet": "A molecule from deep-sea bacteria slowed the amoeba’s growth in lab tests, raising hope for a new treatment.",
-      "summary": "Scientists found a molecule from deep-sea bacteria that slowed the growth of a deadly brain-eating amoeba in lab tests. This discovery raises hope for a new treatment against the amoeba."
     }
   ]
 }
