@@ -1,7 +1,21 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-18T05:35:29.558Z",
+  "updatedAt": "2026-12-18T12:58:52.643Z",
   "articles": [
+    {
+      "title": "Math’s biggest mystery appears solved — with some help from AI",
+      "link": "https://www.snexplores.org/article/ai-solved-riemann-proof-math-mystery",
+      "published": "2026-12-18T11:30:00.000Z",
+      "snippet": "The proof apparently settles math's 167-year-old Riemann hypothesis, which is related to prime numbers.",
+      "summary": "A new mathematical proof apparently solves the 167-year-old Riemann hypothesis with the help of artificial intelligence. This famous math problem is related to prime numbers."
+    },
+    {
+      "title": "A planet beyond our solar system may glow like Earth’s northern lights",
+      "link": "https://www.snexplores.org/article/radio-waves-exoplanet-aurora-glow",
+      "published": "2026-12-17T14:58:43.000Z",
+      "snippet": "Radio waves from the distant gas giant may hint at its auroral glow — and the superstrong magnetic field behind it.",
+      "summary": "Scientists found radio waves coming from a distant gas giant planet outside our solar system. These radio waves might hint that the planet has a strong magnetic field and an auroral glow similar to Earth's northern lights."
+    },
     {
       "title": "A planet beyond our solar system may glow like Earth’s northern lights",
       "link": "https://www.snexplores.org/article/radio-waves-exoplanet-aurora-glow",
@@ -35,6 +49,13 @@
       "link": "https://www.snexplores.org/article/materials-block-wi-fi-signal",
       "published": "2026-12-17T11:30:00.000Z",
       "snippet": "Spotty Wi-Fi can be a big pain. Try testing different materials to see if they block internet connectivity.",
+      "summary": "Spotty Wi-Fi can be a big pain, so you can try testing different materials to see if they block internet connectivity."
+    },
+    {
+      "title": "Experiment: Which materials block a Wi-Fi signal?",
+      "link": "https://www.snexplores.org/article/materials-block-wi-fi-signal",
+      "published": "2026-12-17T11:30:00.000Z",
+      "snippet": "Spotty Wi-Fi can be a big pain. Try testing different materials to see if they block internet connectivity.",
       "summary": "To fix annoying spotty Wi-Fi, you can do an experiment to test which materials block internet connectivity."
     },
     {
@@ -49,6 +70,13 @@
       "link": "https://www.snexplores.org/article/comedy-professor-teach-funny-humor",
       "published": "2026-12-16T11:30:00.000Z",
       "snippet": "Anne Libera helps students learn to build focus, listening and response skills as a group through improv and comedy.",
+      "summary": "Comedy professor Anne Libera uses improv and comedy to help students build focus, listening, and response skills as a group. She teaches her students how to be funnier."
+    },
+    {
+      "title": "This comedy professor teaches students to be funnier",
+      "link": "https://www.snexplores.org/article/comedy-professor-teach-funny-humor",
+      "published": "2026-12-16T11:30:00.000Z",
+      "snippet": "Anne Libera helps students learn to build focus, listening and response skills as a group through improv and comedy.",
       "summary": "Anne Libera is a comedy professor who teaches students how to be funnier. She uses improv and comedy to help students build focus, listening, and response skills as a group."
     },
     {
@@ -57,34 +85,6 @@
       "published": "2026-12-16T11:30:00.000Z",
       "snippet": "Anne Libera helps students learn to build focus, listening and response skills as a group through improv and comedy.",
       "summary": "Anne Libera is a comedy professor who teaches students how to improve their focus, listening, and response skills. She helps them learn these abilities as a group through improv and comedy."
-    },
-    {
-      "title": "This comedy professor teaches students to be funnier",
-      "link": "https://www.snexplores.org/article/comedy-professor-teach-funny-humor",
-      "published": "2026-12-16T11:30:00.000Z",
-      "snippet": "Anne Libera helps students learn to build focus, listening and response skills as a group through improv and comedy.",
-      "summary": "Anne Libera is a comedy professor who uses improv to help students build focus, listening, and response skills as a group. Her classes teach students how to be funnier together."
-    },
-    {
-      "title": "This comedy professor teaches students to be funnier",
-      "link": "https://www.snexplores.org/article/comedy-professor-teach-funny-humor",
-      "published": "2026-12-16T11:30:00.000Z",
-      "snippet": "Anne Libera helps students learn to build focus, listening and response skills as a group through improv and comedy.",
-      "summary": "Anne Libera is a comedy professor who teaches students how to be funnier. She uses improv and comedy to help them build focus, listening, and response skills as a group."
-    },
-    {
-      "title": "This comedy professor teaches students to be funnier",
-      "link": "https://www.snexplores.org/article/comedy-professor-teach-funny-humor",
-      "published": "2026-12-16T11:30:00.000Z",
-      "snippet": "Anne Libera helps students learn to build focus, listening and response skills as a group through improv and comedy.",
-      "summary": "Anne Libera is a comedy professor who uses improv to teach students important group skills like focus, listening, and responding. Through comedy, she helps learners work together and build these abilities."
-    },
-    {
-      "title": "This comedy professor teaches students to be funnier",
-      "link": "https://www.snexplores.org/article/comedy-professor-teach-funny-humor",
-      "published": "2026-12-16T11:30:00.000Z",
-      "snippet": "Anne Libera helps students learn to build focus, listening and response skills as a group through improv and comedy.",
-      "summary": "Anne Libera is a comedy professor who teaches students how to build focus, listening, and response skills. She helps them learn these group skills through improv and comedy."
     }
   ]
 }
