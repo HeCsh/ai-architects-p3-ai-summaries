@@ -1,7 +1,14 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-18T19:49:44.832Z",
+  "updatedAt": "2026-12-19T00:39:21.623Z",
   "articles": [
+    {
+      "title": "Math’s biggest mystery appears solved — with some help from AI",
+      "link": "https://www.snexplores.org/article/ai-solved-riemann-proof-math-mystery",
+      "published": "2026-12-18T11:30:00.000Z",
+      "snippet": "The proof apparently settles math's 167-year-old Riemann hypothesis, which is related to prime numbers.",
+      "summary": "An artificial intelligence helped solve the 167-year-old Riemann hypothesis about prime numbers. This major math mystery now appears to be settled."
+    },
     {
       "title": "Math’s biggest mystery appears solved — with some help from AI",
       "link": "https://www.snexplores.org/article/ai-solved-riemann-proof-math-mystery",
@@ -15,6 +22,13 @@
       "published": "2026-12-18T11:30:00.000Z",
       "snippet": "The proof apparently settles math's 167-year-old Riemann hypothesis, which is related to prime numbers.",
       "summary": "A new mathematical proof apparently solves the 167-year-old Riemann hypothesis with the help of artificial intelligence. This famous math problem is related to prime numbers."
+    },
+    {
+      "title": "A planet beyond our solar system may glow like Earth’s northern lights",
+      "link": "https://www.snexplores.org/article/radio-waves-exoplanet-aurora-glow",
+      "published": "2026-12-17T14:58:43.000Z",
+      "snippet": "Radio waves from the distant gas giant may hint at its auroral glow — and the superstrong magnetic field behind it.",
+      "summary": "Scientists have detected radio waves coming from a distant gas giant planet outside our solar system. These waves might mean the planet has a strong magnetic field and a glowing aurora similar to Earth's northern lights."
     },
     {
       "title": "A planet beyond our solar system may glow like Earth’s northern lights",
@@ -71,20 +85,6 @@
       "published": "2026-12-17T11:30:00.000Z",
       "snippet": "Spotty Wi-Fi can be a big pain. Try testing different materials to see if they block internet connectivity.",
       "summary": "Spotty Wi-Fi can be a big pain, so you can try testing different materials to see if they block internet connectivity."
-    },
-    {
-      "title": "Experiment: Which materials block a Wi-Fi signal?",
-      "link": "https://www.snexplores.org/article/materials-block-wi-fi-signal",
-      "published": "2026-12-17T11:30:00.000Z",
-      "snippet": "Spotty Wi-Fi can be a big pain. Try testing different materials to see if they block internet connectivity.",
-      "summary": "To fix annoying spotty Wi-Fi, you can do an experiment to test which materials block internet connectivity."
-    },
-    {
-      "title": "Experiment: Which materials block a Wi-Fi signal?",
-      "link": "https://www.snexplores.org/article/materials-block-wi-fi-signal",
-      "published": "2026-12-17T11:30:00.000Z",
-      "snippet": "Spotty Wi-Fi can be a big pain. Try testing different materials to see if they block internet connectivity.",
-      "summary": "You can test different materials to see which ones block Wi-Fi signals and cause spotty internet. Try doing this experiment to find out how materials affect your connectivity."
     }
   ]
 }
