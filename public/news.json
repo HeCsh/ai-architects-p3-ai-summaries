@@ -1,7 +1,14 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-20T12:34:41.520Z",
+  "updatedAt": "2026-12-20T19:23:58.513Z",
   "articles": [
+    {
+      "title": "Math’s biggest mystery appears solved — with some help from AI",
+      "link": "https://www.snexplores.org/article/ai-solved-riemann-proof-math-mystery",
+      "published": "2026-12-18T11:30:00.000Z",
+      "snippet": "The proof apparently settles math's 167-year-old Riemann hypothesis, which is related to prime numbers.",
+      "summary": "Mathematicians appear to have solved a 167-year-old mystery about prime numbers called the Riemann hypothesis, with some help from artificial intelligence. The new proof settles this long-standing mathematical problem."
+    },
     {
       "title": "Math’s biggest mystery appears solved — with some help from AI",
       "link": "https://www.snexplores.org/article/ai-solved-riemann-proof-math-mystery",
@@ -63,6 +70,13 @@
       "link": "https://www.snexplores.org/article/radio-waves-exoplanet-aurora-glow",
       "published": "2026-12-17T14:58:43.000Z",
       "snippet": "Radio waves from the distant gas giant may hint at its auroral glow — and the superstrong magnetic field behind it.",
+      "summary": "Scientists detected radio waves from a distant planet outside our solar system. This discovery suggests the faraway gas giant has a powerful magnetic field and a glowing aurora similar to Earth's northern lights."
+    },
+    {
+      "title": "A planet beyond our solar system may glow like Earth’s northern lights",
+      "link": "https://www.snexplores.org/article/radio-waves-exoplanet-aurora-glow",
+      "published": "2026-12-17T14:58:43.000Z",
+      "snippet": "Radio waves from the distant gas giant may hint at its auroral glow — and the superstrong magnetic field behind it.",
       "summary": "Scientists found radio waves coming from a distant planet outside our solar system. These waves might mean the giant planet has a superstrong magnetic field and a glowing aurora like Earth's northern lights."
     },
     {
@@ -71,20 +85,6 @@
       "published": "2026-12-17T14:58:43.000Z",
       "snippet": "Radio waves from the distant gas giant may hint at its auroral glow — and the superstrong magnetic field behind it.",
       "summary": "Scientists have detected radio waves from a distant gas giant planet outside our solar system. These radio waves might suggest that the planet has a strong magnetic field and a glowing aurora similar to Earth's northern lights."
-    },
-    {
-      "title": "A planet beyond our solar system may glow like Earth’s northern lights",
-      "link": "https://www.snexplores.org/article/radio-waves-exoplanet-aurora-glow",
-      "published": "2026-12-17T14:58:43.000Z",
-      "snippet": "Radio waves from the distant gas giant may hint at its auroral glow — and the superstrong magnetic field behind it.",
-      "summary": "Radio waves from a distant gas giant might hint at its auroral glow. This discovery could also point to the superstrong magnetic field behind the planet."
-    },
-    {
-      "title": "A planet beyond our solar system may glow like Earth’s northern lights",
-      "link": "https://www.snexplores.org/article/radio-waves-exoplanet-aurora-glow",
-      "published": "2026-12-17T14:58:43.000Z",
-      "snippet": "Radio waves from the distant gas giant may hint at its auroral glow — and the superstrong magnetic field behind it.",
-      "summary": "Scientists detected radio waves coming from a distant planet outside our solar system. This discovery suggests the faraway giant gas planet has a superstrong magnetic field that creates a glowing auroral light like Earth's northern lights."
     }
   ]
 }
