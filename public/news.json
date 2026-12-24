@@ -1,7 +1,14 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-24T01:33:11.723Z",
+  "updatedAt": "2026-12-24T10:38:18.268Z",
   "articles": [
+    {
+      "title": "Math’s biggest mystery appears solved — with some help from AI",
+      "link": "https://www.snexplores.org/article/ai-solved-riemann-proof-math-mystery",
+      "published": "2026-12-18T11:30:00.000Z",
+      "snippet": "The proof apparently settles math's 167-year-old Riemann hypothesis, which is related to prime numbers.",
+      "summary": "Math experts used artificial intelligence to help solve the 167-year-old Riemann hypothesis about prime numbers. This major achievement appears to settle one of math's biggest mysteries."
+    },
     {
       "title": "Math’s biggest mystery appears solved — with some help from AI",
       "link": "https://www.snexplores.org/article/ai-solved-riemann-proof-math-mystery",
@@ -78,13 +85,6 @@
       "published": "2026-12-18T11:30:00.000Z",
       "snippet": "The proof apparently settles math's 167-year-old Riemann hypothesis, which is related to prime numbers.",
       "summary": "Mathematicians appear to have solved a 167-year-old mystery about prime numbers called the Riemann hypothesis, with some help from artificial intelligence. The new proof settles this long-standing mathematical problem."
-    },
-    {
-      "title": "Math’s biggest mystery appears solved — with some help from AI",
-      "link": "https://www.snexplores.org/article/ai-solved-riemann-proof-math-mystery",
-      "published": "2026-12-18T11:30:00.000Z",
-      "snippet": "The proof apparently settles math's 167-year-old Riemann hypothesis, which is related to prime numbers.",
-      "summary": "Mathematicians have apparently solved a 167-year-old mystery called the Riemann hypothesis with the help of artificial intelligence. This famous mathematical problem is related to prime numbers."
     }
   ]
 }
